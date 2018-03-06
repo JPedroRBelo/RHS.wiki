@@ -4,6 +4,6 @@ If you are having troubles with the particles appearing on the screen, even with
 
 * In Unity, add the Layer SmellParticle;
 
-* On each of the objects with "smell" particles, select the Layer SmellParticle.
+* On each of the objects with "smell" particles, in the Layer option, select SmellParticle.
 
 This should solve the problem.
