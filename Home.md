@@ -1,2 +1,2 @@
-# Welcome to the RHS wiki!
+# Welcome to the Robot House Simulator wiki!
 ### This wiki is under construction. It will be receiving updates gradually.
